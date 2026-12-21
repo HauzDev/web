@@ -1,0 +1,16 @@
+User-agent: *
+Disallow: /api/
+Disallow: /app
+Disallow: /settings
+Disallow: /notifications
+Disallow: /search
+Disallow: /viewed
+Disallow: /moderation
+Disallow: /audit
+Disallow: /invite/
+Disallow: /oauth/
+Disallow: /reset-password
+Disallow: /verify-email
+Disallow: /unsubscribe
+
+Sitemap: https://hauz.dev/sitemap.xml

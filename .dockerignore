@@ -1,0 +1,9 @@
+.git
+node_modules
+build
+.svelte-kit
+.env
+.env.*
+
+# A chave do site do Turnstile é pública e o Vite precisa dela no build.
+!.env
